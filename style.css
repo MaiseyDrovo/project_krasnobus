@@ -1,0 +1,18 @@
+.map {
+    background-color: f;
+    width: 6480px;
+    height: 5165px;
+}
+.forest , .light_forest {
+    opacity: 30%;
+}
+.map div , .map div div , .map div div div {
+    position: absolute;
+}
+.railways img {
+    position: absolute;
+    top: 1187px;
+}
+.marchroute div img {
+    position: absolute;
+}
